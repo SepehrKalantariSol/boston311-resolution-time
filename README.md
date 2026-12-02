@@ -36,7 +36,7 @@ The notebook was written and run in **Google Colab**.
 
 1. Put `og_311_ServiceRequest_2021.csv` in `MyDrive/CMP6202/datasets/` on Google Drive, or change `DATA_PATH` in the setup cell.
 2. Open `boston311_resolution_time.ipynb` in Colab and run all cells. The notebook mounts Google Drive in the setup cell.
-3. Running locally instead: `pip install -r requirements.txt`, remove the `google.colab` lines and point `DATA_PATH` to the folder that holds the data.
+3. Running locally instead: use Python 3.13, run `pip install -r requirements.txt` (the package versions used in Colab), remove the `google.colab` lines and point `DATA_PATH` to the folder that holds the data.
 
 `random_state=42` is used for the sample, the split and the models, so the results can be reproduced.
 
